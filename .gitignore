@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.mypy_cache/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignore future generated results, but retain the two demonstration runs
+results/*
+!results/1000x1000_GUI/
+!results/1000x1000_CLI/
+!results/1000x1000_GUI/**
+!results/1000x1000_CLI/**
